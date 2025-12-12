@@ -30,3 +30,23 @@ Built with **React** and a clean component-based architecture, the application i
 
 ## 📁 Project Structure
 
+    src/
+     ├── components/
+     │    ├── QuizApp.jsx
+     │    ├── ScoreView.jsx
+     │    ├── QuestionCard.jsx
+     │    └── Timer.jsx
+     ├── data/
+     │    └── questions.js
+     ├── assets/
+     └── indexClient.jsx
+    public/
+    package.json
+    README.md
+
+
+
+
+
+
+
