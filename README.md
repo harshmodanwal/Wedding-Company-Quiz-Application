@@ -44,6 +44,18 @@ Built with **React** and a clean component-based architecture, the application i
     package.json
     README.md
 
+    ---
+
+    
+---
+
+## 📦 Installation & Setup
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/harshmodanwal/Wedding-Company-Quiz-Application.git
+
+
 
 
 
